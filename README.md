@@ -1,1 +1,1 @@
-# aurora-knowledge-base
+# Aurora Knowledge Base
